@@ -1,0 +1,7 @@
+# Shell-Skripte laufen auf Android: immer LF (CRLF bricht sh). Bilder/Binaries nie umwandeln.
+*.sh text eol=lf
+gradlew text eol=lf
+*.png binary
+*.webp binary
+*.ico binary
+*.jar binary

@@ -1,0 +1,17 @@
+# Build-Ergebnisse und lokale Einstellungen
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+*.apk
+*.aab
+
+# Signierschluessel nie einchecken
+*.jks
+*.keystore
+*.p12
+
+__pycache__/
+*.log
