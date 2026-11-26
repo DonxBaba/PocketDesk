@@ -40,6 +40,7 @@ Verbinde dein Handy kabellos mit einem Fernseher (Miracast / „Bildschirm spieg
 
 1. APK aus den Releases installieren (`PocketDesk-x.y.apk`).
 2. PocketDesk öffnen und den **Root-Zugriff erlauben**. Magisk fragt nach; bei **KernelSU** muss PocketDesk in der KernelSU-App unter „Superuser“ von Hand eingeschaltet werden.
+   *Nach einer Neuinstallation (nicht bei Updates) kann KernelSU noch die alte App-Nummer gespeichert haben: KernelSU-App schließen, neu öffnen, Liste aktualisieren und den Schalter für PocketDesk einmal aus- und wieder einschalten.*
 3. Benachrichtigungen erlauben. Die App richtet sich den Rest per Root selbst ein (Overlay-Recht, Benachrichtigungszugriff, Autostart).
 4. Optional: Kachel „PocketDesk“ in die Schnelleinstellungen ziehen.
 
