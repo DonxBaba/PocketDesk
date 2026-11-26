@@ -14,6 +14,10 @@ Verbinde dein Handy kabellos mit einem Fernseher (Miracast / „Bildschirm spieg
 | ![Desktop](docs/screenshots/tv-desktop.png) | ![App im Vollbild](docs/screenshots/tv-app.png) |
 | **Schnelleinstellungen** | **Geöffnete Fenster** |
 | ![Schnelleinstellungen](docs/screenshots/tv-quick.png) | ![Fensterliste](docs/screenshots/tv-windows.png) |
+| **App-Liste** (Apps aus Datenschutzgründen unkenntlich) | **YouTube im Fenster** |
+| ![App-Liste](docs/screenshots/tv-drawer.png) | ![YouTube](docs/screenshots/tv-youtube.png) |
+
+<sub>Video im Screenshot: „Big Buck Bunny“ © 2008 Blender Foundation, [peach.blender.org](https://peach.blender.org/), Lizenz CC BY 3.0. Empfehlungen und Kommentare sind unkenntlich gemacht.</sub>
 
 | Startseite | Touchpad | Touchpad mit Tastatur |
 |---|---|---|
